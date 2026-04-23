@@ -1,0 +1,90 @@
+# =========================
+# 🔥 PYTHON (BACKEND)
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Flask
+instance/
+*.log
+
+# =========================
+# 🧠 AI / MODELS (IMPORTANT)
+# =========================
+Trained_Model/
+TrainingImage/
+Temp/
+
+# InsightFace models (auto downloaded)
+.insightface/
+*.onnx
+
+# =========================
+# 🗄 DATABASE
+# =========================
+*.db
+*.sql
+*.sqlite
+
+# =========================
+# 🔐 SECRETS
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# ⚛️ FRONTEND (REACT / VITE)
+# =========================
+node_modules/
+dist/
+build/
+
+# Vite cache
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# 🖥 SYSTEM FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 🧰 IDE FILES
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# ⚙️ BUILD / EXE FILES
+# =========================
+build/
+dist/
+*.exe
+*.spec
+
+# =========================
+# 🧪 TEMP FILES
+# =========================
+*.tmp
+*.temp
+
+# =========================
+# 📦 ZIP / EXPORTS
+# =========================
+*.zip
+*.rar
+*.7z
